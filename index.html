@@ -1,1 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sen Jun Yu | Junior UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Sen Jun Yu, a junior UI/UX designer working in Figma, based in Selangor, Malaysia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home">Sen Jun Yu</a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#languages">Languages</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary header-cta" href="mailto:ivansenjunyu@gmail.com">Contact</a>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main>
+
+    <!-- ===== FRONT PAGE ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hello">Hi, I'm Jun Yu</p>
+
+          <!-- The headline sits inside a Figma-style selection box -->
+          <div class="selection" id="selection">
+            <span class="sel-name">Junior UI/UX Designer</span>
+            <h1>I design clear, friendly app screens in Figma.</h1>
+            <span class="handle tl"></span><span class="handle tr"></span>
+            <span class="handle bl"></span><span class="handle br"></span>
+            <span class="sel-size" id="sel-size">Hug &times; Hug</span>
+          </div>
+
+          <p class="lead">Software Engineering graduate from UTAR, now focused on UI/UX design. I turn requirements into wireframes and prototypes, and I can build the screens in code too.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#portfolio">View my work</a>
+            <a class="btn btn-ghost" href="mailto:ivansenjunyu@gmail.com">Email me</a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <div class="photo-frame">
+            <img src="assets/profile.jpg" alt="Portrait of Sen Jun Yu" width="324" height="405">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ME ===== -->
+    <section id="about" class="section section-tint">
+      <div class="container about-grid">
+        <div>
+          <h2>About me</h2>
+          <p>I'm a fresh graduate in Software Engineering from Universiti Tunku Abdul Rahman (UTAR). During my degree I found that the part I enjoyed most was deciding how an app should look and feel, so I'm now looking for a junior UI/UX designer role where I can keep growing.</p>
+          <p>Because I've also written the code, I design with developers in mind: screens that are realistic to build and easy to hand off. I value teamwork, learn quickly, and take feedback as a way to make the work better.</p>
+          <a class="btn btn-primary" href="mailto:ivansenjunyu@gmail.com">Get in touch</a>
+        </div>
+
+        <dl class="facts">
+          <div>
+            <dt>Education</dt>
+            <dd>Bachelor of Science (Honours) Software Engineering, UTAR<br><span class="muted">Oct 2023 to Oct 2026</span></dd>
+          </div>
+          <div>
+            <dt>English</dt>
+            <dd>MUET Band 5</dd>
+          </div>
+          <div>
+            <dt>Leadership</dt>
+            <dd>Head of Publicity and Editorial, Karate Championship<br>President, Kelab Malaysiaku (secondary school)</dd>
+          </div>
+          <div>
+            <dt>Based in</dt>
+            <dd>Puchong, Selangor, Malaysia</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <p class="section-intro">Figma is my main design tool. Everything else supports it.</p>
+
+        <div class="skills-grid">
+          <article class="skill-main">
+            <div class="skill-main-head">
+              <svg class="figma-logo" viewBox="0 0 38 57" aria-hidden="true">
+                <path fill="#1ABCFE" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/>
+                <path fill="#0ACF83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/>
+                <path fill="#FF7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/>
+                <path fill="#F24E1E" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/>
+                <path fill="#A259FF" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/>
+              </svg>
+              <h3>Figma</h3>
+            </div>
+            <ul class="chips">
+              <li>Wireframes</li>
+              <li>High-fidelity mockups</li>
+              <li>Interactive prototypes</li>
+              <li>Auto layout</li>
+              <li>Components and variants</li>
+              <li>Mobile app screens</li>
+              <li>Design handoff</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>UX process</h3>
+            <ul>
+              <li>Turning requirements into user flows</li>
+              <li>Low to high-fidelity wireframing</li>
+              <li>Designing for teamwork and feedback</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Design tools</h3>
+            <ul>
+              <li>Figma</li>
+              <li>AxureRP</li>
+              <li>Canva illustrations</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Front-end</h3>
+            <ul>
+              <li>HTML and CSS</li>
+              <li>React Native</li>
+              <li>Java, C++, PHP, SQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Workflow</h3>
+            <ul>
+              <li>Visual Studio Code, Android Studio</li>
+              <li>AI tools: ChatGPT, Claude Code, Gemini, Copilot</li>
+              <li>Microsoft Word, Excel, PowerPoint</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PORTFOLIO ===== -->
+    <section id="portfolio" class="section section-tint">
+      <div class="container">
+        <div class="portfolio-head">
+          <div>
+            <h2>My portfolio</h2>
+            <p class="section-intro">Projects from my degree, plus a space for my newest Figma work.</p>
+          </div>
+          <!-- Replace the href below with your Figma Community profile link -->
+          <a class="btn btn-figma" href="https://www.figma.com/@your-figma-handle" target="_blank" rel="noopener">Visit my Figma page</a>
+        </div>
+
+        <div class="portfolio-layout">
+          <!-- Left: university projects -->
+          <div class="projects">
+            <article class="project">
+              <div class="project-thumb thumb-phone" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="project-body">
+                <p class="tool">Figma</p>
+                <h3>EZ Clean App</h3>
+                <p>Group project for a home cleaning app. I refined the app's screens in Figma based on the project requirements.</p>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-thumb thumb-web" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="project-body">
+                <p class="tool">AxureRP</p>
+                <h3>Bus Ticket Reservation System</h3>
+                <p>I designed the interfaces for creating a booking, registering, the FAQ page and managing bookings.</p>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-thumb thumb-phone alt" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="project-body">
+                <p class="tool">React Native</p>
+                <h3>Badminton Court Booking App</h3>
+                <p>I built the login, sign-up, display and home screens using React Native, Android Studio and VS Code.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Right: Figma works column. To add a piece, copy a .figma-work block,
+               replace the placeholder <div> with <img src="assets/your-image.png" alt="...">,
+               and set the link to your Figma file or Community post. -->
+          <aside class="figma-column" aria-labelledby="figma-works-title">
+            <h3 id="figma-works-title">Figma works</h3>
+
+            <a class="figma-work empty" href="https://www.figma.com/@your-figma-handle" target="_blank" rel="noopener">
+              <div class="work-placeholder"><span>+</span></div>
+              <p>New Figma project coming soon</p>
+            </a>
+
+            <a class="figma-work empty" href="https://www.figma.com/@your-figma-handle" target="_blank" rel="noopener">
+              <div class="work-placeholder"><span>+</span></div>
+              <p>New Figma project coming soon</p>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LANGUAGES ===== -->
+    <section id="languages" class="section">
+      <div class="container">
+        <h2>Languages</h2>
+        <p class="section-intro">I can work with users and teammates in four languages.</p>
+        <ul class="lang-grid">
+          <li><span class="native">English</span><span class="en">MUET Band 5</span></li>
+          <li><span class="native" lang="zh">中文</span><span class="en">Mandarin Chinese</span></li>
+          <li><span class="native" lang="ms">Bahasa Melayu</span><span class="en">Malay</span></li>
+          <li><span class="native" lang="yue">廣東話</span><span class="en">Cantonese</span></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Let's work together.</strong> I'm open to junior UI/UX designer roles.</p>
+      <a class="btn btn-primary" href="mailto:ivansenjunyu@gmail.com">ivansenjunyu@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
