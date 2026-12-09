@@ -3,8 +3,8 @@
   --white: #FFFFFF;
   --ink: #16202A;        /* main text */
   --ink-soft: #4F5B66;   /* secondary text */
-  --cyan: #00416A;       /* buttons + selection */
-  --cyan-dark: #002E4D;  /* hover */
+  --cyan: #04D9FF;       /* buttons + selection */
+  --cyan-dark: #00B8D9;
   --figma-pink: #E30B5D; /* "Visit my Figma page" */
   --tint: #F4FAFC;       /* alternating section background */
   --line: #DDE6EB;
@@ -56,7 +56,7 @@ h3 { font-size: 1.25rem; }
   white-space: nowrap;
 }
 .btn:active { transform: translateY(1px); }
-.btn-primary { background: var(--cyan); color: var(--white); }
+.btn-primary { background: var(--cyan); color: var(--ink); }
 .btn-primary:hover { background: var(--cyan-dark); }
 .btn-ghost { border-color: var(--ink); color: var(--ink); }
 .btn-ghost:hover { background: var(--ink); color: var(--white); }
@@ -94,7 +94,7 @@ h3 { font-size: 1.25rem; }
   transition: color .2s, background-color .2s;
 }
 .nav-links a:hover { color: var(--ink); background: var(--tint); }
-.nav-links a.active { color: var(--cyan); background: rgba(0, 65, 106, 0.10); }
+.nav-links a.active { color: var(--ink); background: rgba(4, 217, 255, 0.18); }
 .header-cta { padding: 10px 20px; }
 
 /* Thin bar that fills as you scroll through the pages */
@@ -147,7 +147,7 @@ h3 { font-size: 1.25rem; }
   margin-bottom: 6px;
   font-size: 0.8rem;
   font-weight: 500;
-  color: var(--white);
+  color: var(--ink);
   background: var(--cyan);
   padding: 2px 8px;
   border-radius: 4px;
@@ -160,7 +160,7 @@ h3 { font-size: 1.25rem; }
   font-size: 0.75rem;
   font-weight: 500;
   background: var(--cyan);
-  color: var(--white);
+  color: var(--ink);
   padding: 2px 8px;
   border-radius: 4px;
   white-space: nowrap;
@@ -250,7 +250,7 @@ h3 { font-size: 1.25rem; }
 .chips li {
   padding: 8px 16px;
   border-radius: 999px;
-  background: rgba(0, 65, 106, 0.10);
+  background: rgba(4, 217, 255, 0.16);
   font-weight: 500;
   font-size: 0.95rem;
 }
@@ -297,7 +297,7 @@ h3 { font-size: 1.25rem; }
 
 /* Simple drawn wireframe thumbnails (swap for real screenshots later) */
 .project-thumb {
-  background: #E6EEF4;
+  background: #E6F9FD;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -367,8 +367,6 @@ h3 { font-size: 1.25rem; }
 .site-footer { background: var(--ink); color: var(--white); padding: 56px 0; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
 .footer-inner p { font-size: 1.15rem; }
-.site-footer .btn-primary { background: var(--white); color: var(--cyan); }
-.site-footer .btn-primary:hover { background: #DCE8F0; }
 
 /* ===== Responsive ===== */
 @media (max-width: 960px) {
