@@ -20,4 +20,4 @@ This is my personal portfolio website. I'm a Software Engineering graduate from 
 - **Email:** ivansenjunyu@gmail.com
 - **Phone:** 011-60860475
 
-Open to junior UI/UX designer roles in Malaysia.****
+Open to junior UI/UX designer roles in Malaysia.
